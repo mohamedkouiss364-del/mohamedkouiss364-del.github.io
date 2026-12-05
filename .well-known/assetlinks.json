@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mohamedkouiss364_del.twa",
+      "sha256_cert_fingerprints": [
+        "ED:15:D4:B9:9C:53:7C:A2:39:8D:81:25:D8:3D:86:C2:4F:DC:67:74:B2:31:7D:40:A9:09:69:2B:25:CD:8F:CD"
+      ]
+    }
+  }
+]
